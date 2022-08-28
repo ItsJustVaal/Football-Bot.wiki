@@ -1,0 +1,1 @@
+Started coding a discord bot with various custom commands
